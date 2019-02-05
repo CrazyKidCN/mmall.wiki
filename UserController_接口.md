@@ -261,7 +261,7 @@ username, question, answer
 "data": "2c33997f-31e7-4fbc-aa01-914e021152bb" //token，在接下来重置密码会用到
 }
 ```
--On Fail
+- On Fail
 ```json
 {
 "status": 1,
@@ -285,7 +285,7 @@ username, passwordNew, forgetToken
 "msg": "密码修改成功"
 }
 ```
--On Fail
+- On Fail
 ```json
 {
 "status": 1,
