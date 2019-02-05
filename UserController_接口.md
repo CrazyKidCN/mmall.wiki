@@ -256,7 +256,10 @@ username, question, answer
 > Response
 - On Success
 ```json
-
+{
+"status": 0,
+"data": "2c33997f-31e7-4fbc-aa01-914e021152bb" //token，在接下来重置密码会用到
+}
 ```
 -On Fail
 ```json
@@ -264,3 +267,34 @@ username, question, answer
 "status": 1,
 "msg": "问题答案错误"
 }
+
+### 忘记密码重置密码的接口
+> Path
+
+POST /user/forget_reset_password.do
+
+> Parameter
+
+username, passwordNew, forgetToken
+
+> Response
+- On Success
+```json
+{
+"status": 0,
+"msg": "密码修改成功"
+}
+```
+-On Fail
+```json
+{
+"status": 1,
+"msg": "token错误"
+}
+```
+```json
+{
+"status": 1,
+"msg": "token无效或者过期"
+}
+```
